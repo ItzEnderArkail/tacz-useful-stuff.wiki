@@ -2,7 +2,7 @@
 
 ***
 Tags: Mod, Futuristic, Videogames, WW2, WW1, Modern, Bad Quality
-> (The Bad Quality tag could be temporary and it is based on my opinion)
+**To search with a tag, press CTRL + F at the same time**
 ***
 
 Meaning of the tags:
