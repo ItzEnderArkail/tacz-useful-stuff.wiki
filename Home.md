@@ -1,7 +1,7 @@
 ### Here you can find cool gunpacks which are quite hard to find in curseforge or other websites, if possible a link to the original site where the gunpack is provided will be used instead of direct downloads
 
 ***
-Tags: Mod, Futuristic, Videogames, WW2, WW1, Modern, Bad Quality
+Tags: Mod, Futuristic, Videogames, WW2, WW1, Modern, Guns, Attachments, Guns-Only, Attachments-Only, Bad Quality
 **To search with a tag, press CTRL + F at the same time**
 ***
 
@@ -12,5 +12,10 @@ Meaning of the tags:
 * WW2 (this means the gunpack contains weaponry from world war 2 or aesthetically similar to that event)
 * WW1 (this means the gunpack contains weaponry from world war 1 or aesthetically similar to that event)
 * Modern (this means the gunpack contains guns from our modern era)
-* Bad Quality (this means the content inside the gunpack are really low effort or straight up trash, the tag could be temporary)
+* Guns (this means the gunpack contains guns)
+* Attachments (this means the gunpack contains attachments)
+* Guns-Only (this means the gunpack contains guns only)
+* Attachments-Only (this means the gunpack contains attachments only)
+* Bad Quality (this means the contents inside the gunpack are really low effort or straight up trash, the tag could be temporary)
+* High Quality (this means the contents inside the gunpack are really well made and are on par with tacz default pack or probably better)
 ***
