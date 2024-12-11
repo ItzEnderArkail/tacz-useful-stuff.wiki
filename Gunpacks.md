@@ -2,7 +2,7 @@
 
 ***
 Tags: Mod, Futuristic, Videogames, WW2, WW1, Modern, Guns, Attachments, Guns-Only, Attachments-Only, Bad Quality
-**To search with a tag, press CTRL + F at the same time**
+* **To search with a tag, press CTRL + F at the same time**
 ***
 
 Meaning of the tags:
