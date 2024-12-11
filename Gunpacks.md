@@ -1,7 +1,7 @@
 ### Here you can find cool gunpacks which are quite hard to find in curseforge or other websites, if possible a link to the original site where the gunpack is provided will be used instead of direct downloads
 
 ***
-Tags: Mod, Futuristic, Videogames, WW2, WW1, Modern, Guns, Attachments, Guns-Only, Attachments-Only, Bad Quality
+Tags: Mod, Futuristic, Videogames, WW2, WW1, Modern, Guns, Attachments, Guns-Only, Attachments-Only, Bad Quality, High Quality
 * **To search with a tag, press CTRL + F at the same time**
 ***
 
