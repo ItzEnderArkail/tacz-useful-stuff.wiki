@@ -16,6 +16,6 @@ Meaning of the tags:
 * **Attachments** (this means the gunpack contains attachments)
 * **Guns-Only** (this means the gunpack contains guns only)
 * **Attachments-Only** (this means the gunpack contains attachments only)
-* **Bad Quality** (this means the contents inside the gunpack are really low effort or straight up trash, the tag could be temporary)
+* **Bad Quality** (this means the contents inside the gunpack are really low effort or straight up trash in one way or another, the tag could be temporary)
 * **High Quality** (this means the contents inside the gunpack are really well made and are on par with tacz default pack or probably better)
 ***
