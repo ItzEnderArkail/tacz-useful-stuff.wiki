@@ -210,3 +210,142 @@ Version means the version of tacz you need to run this gunpack
 - Version: 1.1.4+
 - Tags: sci-fi, scifi, futuristic
 
+
+### [ARIPS Content Expansion Pack](https://www.curseforge.com/minecraft/customization/tacz-arips-pack-by-astrallin)
+- Creator: AstralRsyLin (Discord ID: 1243362390070788119)
+- Version: 1.1.5+
+- Tags: guns, attachments, scopes, sights, muzzles, silencers, suppressors, grips, stocks, mags, lasers
+
+
+### [Chocolateman: Retro Gunpowder Pack](https://www.curseforge.com/minecraft/customization/chocolateman-retro-gunpowder-gunpack)
+- Creator: DianDaoFish (Discord ID: 830267809002160158)
+- Version: 1.1.4+
+- Tags: guns, attachments, older weaponry, old guns, scopes, muzzles
+
+
+### [Charge Into Battle Pack](https://www.curseforge.com/minecraft/customization/tacz-charge-into-battle-reboot-pack)
+- Creator: LESHUAN_20 (Discord ID: 1152761973717598268)
+- Version: 1.1.4+
+- Tags: guns, attachments, scopes, sights, muzzles, silencers, suppressors, grips, stocks
+
+
+### [TTI Gunpack](https://www.curseforge.com/minecraft/customization/tacz-tti-gunpack-by-koei)
+- Creator: Koei (Discord ID: 1148944364614197379)
+- Version: 1.0.3-
+- Tags: guns, rifles, pistols
+
+
+### [The Division Gunpack](https://www.curseforge.com/minecraft/customization/tacz-the-division-gunpack)
+- Creator: youde79 (Discord ID: 1060550446789435415)
+- Version: 1.1.4+
+- Tags: videogames, tom clancy, rifles
+
+
+### [Helldivers Escalation of Freedom Pack](https://www.curseforge.com/minecraft/customization/tacz-helldivers-escalation-of-freedom)
+- Creator: zeta1918 (Discord ID: 874488457903349791)
+- Version: 1.1.5+
+- Tags: videogames, hell divers
+
+
+### [Helldivers 2 Gunpack](https://www.curseforge.com/minecraft/customization/tacz-helldivers2-gunpack-by-koei)
+- Creator: Koei (Discord ID: 1148944364614197379)
+- Version: 1.1.4+
+- Tags: videogames, hell divers
+
+
+### [Absolute Opponent Pack](https://www.curseforge.com/minecraft/customization/tacz-absolute-opponent-gun-bag)
+- Creator: ZYSQ96 (Discord ID: ?)
+- Version: 1.1.5+
+- Tags: guns, attachments
+
+
+### [Create Armorer](https://www.curseforge.com/minecraft/customization/tacz-create-armorer-koei)
+- Creator: Koei (Discord ID: 1148944364614197379)
+- Version: 1.1.5+
+- Tags: guns, attachments, steampunk
+
+
+### [Throwable Things Pack](https://www.curseforge.com/minecraft/customization/tacz-throwable-thing)
+- Creator: Cosea (Discord ID: ?)
+- Version: 1.1.5+
+- Tags: grenades, brick
+
+
+### [Anomaly Interception EX Pack](https://www.curseforge.com/minecraft/customization/tacz-anomaly-pack)
+- Creator: KohRyu (Discord ID: ?)
+- Version: 1.1.5+
+- Tags: op, guns, videogames, cod, call of duty
+
+
+### [Wolfstone Pack](https://www.curseforge.com/minecraft/customization/tacz-wolfstone-pack)
+- Creator: ZestyMace (Discord ID: 414820227579248650)
+- Version: 1.1.5+
+- Tags: videogames, wolfenstein, pre-ww2
+
+
+### [Blue Archive Super Gunpack](https://www.curseforge.com/minecraft/customization/tacz-blue-archive-super-gun-pack)
+- Creator: Chuila_Hinata (Discord ID: 691318464664829953)
+- Version: 1.1.4+
+- Tags: videogames, bluearchive
+
+
+### [MS-Mobius Gunpack](https://www.curseforge.com/minecraft/customization/tacz-ms-mobius-gunpack)
+- Creator: sf2403 (Discord ID: 1189385501229195384)
+- Version: 1.1.5+
+- Tags: sci-fi, scifi, futuristic, op
+
+
+### [Starfish & Blocks](https://www.curseforge.com/minecraft/customization/tacz-starfish-blocks)
+- Creator: TWSFTS_03207 (Discord ID: 1046404271148650547)
+- Version: 1.1.4+
+- Tags: guns, attachments
+
+
+### [Immersive Armorer](https://www.curseforge.com/minecraft/customization/tacz-immersive-armorer-koei)
+- Creator: Koei (Discord ID: 1148944364614197379)
+- Version: 1.1.5+
+- Tags: guns, attachments, immersive engineering
+
+
+### [Apocalypse Gunpack](https://www.curseforge.com/minecraft/customization/tacz-apocalypse-gun-pack)
+- Creator: Am1ethy (Discord ID: 997440993664188506)
+- Version: 1.1.4+
+- Tags: guns, attachments, battlefield
+
+
+### [Golden Zero Pack](https://www.curseforge.com/minecraft/mc-addons/golden-zeros)
+- Creator: Zero_Louise (Discord ID: 698368581381128232)
+- Version: 1.1.4+
+- Tags: reskins, guns, attachments, scopes, sights
+
+
+### [MCS2 Gunpack](https://www.curseforge.com/minecraft/customization/tacz-mcs2-gunpack)
+- Creator: Tmhgutsun (Discord ID: ?)
+- Version: 1.1.4+
+- Tags: videogames, counter strike, counter-strike, cs2
+
+
+### [Annoying Villagers Weaponspack](https://www.curseforge.com/minecraft/customization/tacz-annoyingvillagersweaponspack)
+- Creator: HayaseChizuru (Discord ID: ?)
+- Version: 1.1.6+
+- Tags: melee
+
+
+### [RABasya Firepower Pack](https://www.curseforge.com/minecraft/customization/tacz-rabasya-firepower-pack)
+- Creator: RABasya (Discord ID: 1311678441627713609)
+- Version: 1.1.5+
+- Tags: mgs, machine guns
+
+
+### [Rebel Gunpack](https://www.curseforge.com/minecraft/customization/tacz-rebel-gunpack)
+- Creator: DianDaoFish (Discord ID: 830267809002160158)
+- Version: 1.1.4+
+- Tags: guns, attachments
+
+
+### [BeansGuns](https://www.curseforge.com/minecraft/customization/tacz-beansguns-gunpack)
+- Creator: BeansBen (Discord ID: 1236846738388815954)
+- Version: 1.1.4+
+- Tags: guns, attachments
+
+
