@@ -146,7 +146,7 @@ Version means the version of tacz you need to run this gunpack
 - Tags: guns, attachments, scopes, sights, muzzles, silencers, suppressors, grips, stocks, lasers
 
 
-### [Perseus](https://www.curseforge.com/minecraft/mc-addons/tacz-perseus-gun-pack)
+### [Perseus Gunpack](https://www.curseforge.com/minecraft/mc-addons/tacz-perseus-gun-pack)
 - Creator: aaanjuinami (Discord ID: 1123914732517208085)
 - Version: 1.1.4+
 - Tags: sci-fi, scifi, futuristic, guns, attachments, mags
@@ -158,7 +158,7 @@ Version means the version of tacz you need to run this gunpack
 - Tags: sci-fi, scifi, futuristic, guns, attachments, videogames
 
 
-### [Call of Duty Warzone](https://www.curseforge.com/minecraft/customization/tacz-call-of-duty-warzone-gunpack)
+### [Call of Duty Warzone Gunpack](https://www.curseforge.com/minecraft/customization/tacz-call-of-duty-warzone-gunpack)
 - Creator: TuziBeier (Discord ID: 400931490935865366)
 - Version: 1.1.5+
 - Tags: videogames, call of duty, cod
