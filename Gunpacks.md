@@ -5,7 +5,7 @@ Version means the version of tacz you need to run this gunpack
 ***
 
 ### [Modern Warfare Gunpack](https://www.curseforge.com/minecraft/mc-addons/mw-gun-pack-for-tacz)
-- Creator: TheWindowsGuy (Discord ID: 767263734791012374
+- Creator: TheWindowsGuy (Discord ID: 767263734791012374)
 - Version: 1.1.4+
 - Tags: cod, call of duty, videogames, guns, attachments, scopes, sights, muzzles, silencers, suppressors, grips, stocks, mags
 
