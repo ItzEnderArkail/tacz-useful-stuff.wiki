@@ -446,3 +446,75 @@ Version means the version of tacz you need to run this gunpack
 - Tags: pre-ww1, older weaponry, old guns
 
 
+### [Stalker Gunpack](https://www.curseforge.com/minecraft/customization/tacz-stalker-gunpack)
+- Creator: NothingTs (Discord ID: 264302890506649601)
+- Version: 1.1.4+
+- Tags: videogames, s.t.a.l.k.e.r, 4k
+
+
+### [Raw Engine Gunpack](https://www.curseforge.com/minecraft/customization/tacz-raw-engine-pack)
+- Creator: NothingTs (Discord ID: 264302890506649601)
+- Version: 1.1.4+
+- Tags: guns, 4k,
+
+
+### [The Continental Gunpack](https://www.curseforge.com/minecraft/customization/tacz-the-continental-gunpack)
+- Creator: duskdawn (Discord ID: 1332281494990880810)
+- Version: 1.1.5+
+- Tags: pistols, guns, attachments, muzzles
+
+
+### [Nitrogen Gunpack](https://www.curseforge.com/minecraft/customization/tacz-nitrogen-gunpack)
+- Creator: 0tt0258 (Discord ID: 1036516612737601556)
+- Version: 1.0.3-
+- Tags: guns, revolvers
+
+
+### [Warhammer 40k: DarkTide Gunpack](https://www.curseforge.com/minecraft/customization/tacz-x-warhammer-40k-darktide-gunpack)
+- Creator: Ink_Yuki (Discord ID: 1105453403682914415)
+- Version: 1.0.3-
+- Tags: videogames, guns
+
+
+### [Xiaomantou Gunpack](https://www.curseforge.com/minecraft/customization/tacz-xiaomantou-gunpack)
+- Creator: HinataDaisuki (Discord ID: ?)
+- Version: 1.0.3-
+- Tags: guns, miniguns
+
+
+### [Call of Duty Modern Warfare 2023 Gunpack](https://www.curseforge.com/minecraft/customization/tacz-call-of-duty-modern-warfare-2023-gunpack)
+- Creator: TuziBeier (Discord ID: 400931490935865366)
+- Version: 1.1.4
+- Tags: videogames, cod, call-of-duty
+
+
+### [Blue-tin Cookie Gunpack](https://www.curseforge.com/minecraft/customization/tacz-blue-tin-cookie-gun-pack)
+- Creator: Mr_Cheese (Discord ID: ?)
+- Version: 1.1.4+
+- Tags: reskins, guns, attachments
+
+
+### [Half-Life Gunpack](https://www.curseforge.com/minecraft/customization/tacz-half-life-gunpack)
+- Creator: Sialriuz (Discord ID: ?)
+- Version: 1.1.5+
+- Tags: hl2, hl, videogames
+
+
+### [Khan's Craft Gunpack](https://www.curseforge.com/minecraft/customization/tacz-khancraftgunpack)
+- Creator: Khan_offline (Discord ID: ?)
+- Version: 1.1.5+
+- Tags: ww1, ww2, pre-ww1, older weaponry, old guns
+
+
+### [It a Big Gun Gunpack](https://www.curseforge.com/minecraft/customization/tacz-it-a-big-gun)
+- Creator: Cosea (Discord ID: ?)
+- Version: 1.1.4+
+- Tags: op, heavy weapons
+
+
+### [Ars Armorer](https://www.curseforge.com/minecraft/customization/tacz-ars-armorer-koei)
+- Creator: Koei (Discord ID: 1148944364614197379)
+- Version: 1.1.5+
+- Tags: magic
+
+
