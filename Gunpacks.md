@@ -518,3 +518,43 @@ Version means the version of tacz you need to run this gunpack
 - Tags: magic
 
 
+### [Sanzu no kawa Gunpack](https://www.curseforge.com/minecraft/customization/tacz-sanzu-no-kawa-gunpack)
+- Creator: HansKaffee  (Discord ID: 327443235016540172)
+- Version: 1.1.4+
+- Tags: ww2, guns
+
+
+### [TWX Laboratory Gunpack](https://www.curseforge.com/minecraft/customization/tacz-twx-laboratory)
+- Creator: Ainxsitaad (Discord ID: ?)
+- Version: 1.1.4+
+- Tags: sci-fi, scifi, futuristic, guns, attachments
+
+
+### [Titanfall Gunpack](https://www.curseforge.com/minecraft/customization/tacz-titanfall-gun-pack)
+- Creator: Sunbrella (Discord ID: ?)
+- Version: 1.0.3-
+- Tags: videogames, tf
+
+
+### [Resident Evil Gunpack](https://www.curseforge.com/minecraft/customization/tacz-re-gunpack-resident-evil)
+- Creator: Lutaria (Discord ID: ?)
+- Version: 1.1.6+
+- Tags: videogame, re, resident-evil
+
+
+### [The Chronicles of the Trenches Gunpack](https://www.curseforge.com/minecraft/customization/the-chronicles-of-the-trenches-gunpack)
+- Creator: QMZHNY (Discord ID: ?)
+- Version: 1.1.4+
+- Tags: ww1, pre-ww2
+
+
+### [Ares Gunpack](https://www.curseforge.com/minecraft/customization/ares-gun-pack-for-tacz)
+- Creator: Ahpu_ (Discord ID: ?)
+- Version: 1.1.4+
+- Tags: guns
+
+
+### [Hamster's Blue Archive Gunpack](https://www.curseforge.com/minecraft/customization/tacz-hamster-s-blue-archive-gunpack)
+- Creator: hamsterbaron (Discord ID: 339405334080913411)
+- Version: 1.1.4+
+- Tags: videogames, ba, blue-archive
