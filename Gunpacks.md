@@ -33,7 +33,7 @@ Version means the version of tacz you need to run this gunpack
 - Version: 1.0.3-
 - Tags: older weaponry, old guns
 
-### [Halo Gunpack](https://www.curseforge.com/minecraft/customization/tacz-halo-weapon-pack-for-tacz)
+### [Halo Weapon Pack](https://www.curseforge.com/minecraft/customization/tacz-halo-weapon-pack-for-tacz)
 - Creator: RPA60 (Discord ID: ?)
 - Version: 1.1.5+
 - Tags: master chief, videogames, sci-fi, scifi, futuristic
@@ -347,5 +347,102 @@ Version means the version of tacz you need to run this gunpack
 - Creator: BeansBen (Discord ID: 1236846738388815954)
 - Version: 1.1.4+
 - Tags: guns, attachments
+
+
+### [Pixel Gun 3D Classic Gunpack](https://www.curseforge.com/minecraft/customization/tacz-pixel-gun-3d-gun-pack)
+- Creator: SicarioFG (Discord ID: ?)
+- Version: 1.1.5+
+- Tags: videogames, retro, sci-fi, scifi, futuristic
+
+
+### [Blue Archive FPS Gunpack](https://www.curseforge.com/minecraft/customization/taczbluearchive-fps-pack-jp)
+- Creator: skylake1008 (Discord ID: 308099822760624129)
+- Version: 1.1.4+
+- Tags: videogames, sci-fi, scifi, futuristic
+
+
+### [Return to Delta: Peak Showdown](https://www.curseforge.com/minecraft/customization/r-d-p-s)
+- Creator: Takanashi_Kiana (Discord ID: ?)
+- Version: 1.1.4+
+- Tags: videogames, delta force, delta-force
+
+
+### [World War 2 Gunpack](https://www.curseforge.com/minecraft/customization/tacz-world-war-2-gunpack)
+- Creator: qtgs (Discord ID: 973962899175407617)
+- Version: 1.0.3-
+- Tags: ww2, guns
+
+
+### [Deep Rock Galactic Gunpack](https://www.curseforge.com/minecraft/customization/deep-rock-galactic-gun-pack)
+- Creator: SicarioFG (Discord ID: ?)
+- Version: 1.1.5+
+- Tags: videogames, retro, sci-fi, scifi, futuristic
+
+
+### [The Old Gun Gunpack](https://www.curseforge.com/minecraft/customization/tacz-the-old-gun-append-pack)
+- Creator: NEWERA (Discord ID: ?)
+- Version: 1.0.3-
+- Tags: ww2, guns
+
+
+### [Star Wars Gunpack](https://www.curseforge.com/minecraft/customization/tacz-starwars-gunpack)
+- Creator: AVVWMA (Discord ID: ?)
+- Version: 1.1.6+
+- Tags: videogames, starwars, sci-fi, scifi, futuristic, attachments, guns, scopes, sights
+
+
+### [Enlisted Gunpack](https://www.curseforge.com/minecraft/customization/tacz-enlisted-gunpack)
+- Creator: tonier (Discord ID: 1117891054327300156)
+- Version: 1.1.4+
+- Tags: videogames, ww2
+
+
+### [Halo Gunpack](https://www.curseforge.com/minecraft/customization/tacz-halo-gun-pack)
+- Creator: TFJHBYYFV (Discord ID: 1306993482056863809)
+- Version: 1.1.6+
+- Tags: videogames, master chief, sci-fi, scifi, futuristic
+(NOTE: Be aware as this gunpack has guns with the highest cube count known in tacz, might cause your fps to dip from 60 to 5 when equipping or dropping them)
+
+
+### [CrossFire Legends's VVIP](https://www.curseforge.com/minecraft/customization/tacz-vvip-of-cf)
+- Creator: MuYan (Discord ID: ?)
+- Version: 1.1.6+
+- Tags: videogames, melee, guns
+
+
+### [Call of Duty: Infinite Warfare Gunpack](https://www.curseforge.com/minecraft/customization/tacz-infinite-warfare)
+- Creator: TuziBeier (Discord ID: 400931490935865366)
+- Version: 1.1.4+
+- Tags: videogames, cod, call-of-duty
+
+
+### [Glory of the Republic Gunpack](https://www.curseforge.com/minecraft/customization/the-glory-of-the-republic-gunpack)
+- Creator: QMZHNY (Discord ID: ?)
+- Version: 1.1.5+
+- Tags: guns, rifles
+
+
+### [Alex Kim's Gunpack](https://www.curseforge.com/minecraft/customization/alex-kims-gunpack-tacz-gun-pack)
+- Creator: Alex_kim_AK (Discord ID: ?)
+- Version: 0
+- Tags: ww1, ww2, guns, attachments
+
+
+### [SX Gunpack](https://www.curseforge.com/minecraft/customization/tacz-sxgunpack)
+- Creator: AVVWMA (Discord ID: ?)
+- Version: 1.1.6+
+- Tags: ww1, ww2, guns, attachments, scopes, sights, muzzles
+
+
+### [Double Firepower Gunpack](https://www.curseforge.com/minecraft/customization/tacz-double-firepower-gun-pack)
+- Creator: cima_silchin_warfare (Discord ID: 1006790256802136064)
+- Version: 1.1.5+
+- Tags: akimbo, guns
+
+
+### [Relics & Antiques](https://www.curseforge.com/minecraft/customization/relics-antiques)
+- Creator: FallnSoda (Discord ID: 566455293634936842)
+- Version: 1.1.4+
+- Tags: pre-ww1, older weaponry, old guns
 
 
