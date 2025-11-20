@@ -68,6 +68,7 @@ Version means the version of tacz you need to run this gunpack
 - Version: 1.1.5+
 - Tags: attachments, guns, scopes, sights, muzzles, silencers, suppressors, grips, lasers
 
+
 ### [Modern Warfare 2019 Weapons](https://www.curseforge.com/minecraft/customization/tacz-modern-warfare-2019-weapons-for-tac-zero)
 - Creator: black_paper (Discord ID: ?)
 - Version: 1.1.4+
