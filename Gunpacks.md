@@ -1,4 +1,4 @@
-Information might be outdated or missing, if so please contact me through the official [TaCZ Discord server](https://discord.gg/uX6TdWUVpA)
+Information might be outdated or missing, if so please contact me through the official [TaCZ Discord server](https://discord.gg/uX6TdWUVpA) or create a new issue in this github repo
 use your browser f3 search feature in order to find what you want
 Version means the version of tacz you need to run this gunpack
 
@@ -558,3 +558,75 @@ Version means the version of tacz you need to run this gunpack
 - Creator: hamsterbaron (Discord ID: 339405334080913411)
 - Version: 1.1.4+
 - Tags: videogames, ba, blue-archive
+
+
+## [Hui Lin Gunpack](https://www.curseforge.com/minecraft/customization/tacz-hui-lin)
+- Creator: 12sssssss (Discord ID: 1250357943208247383)
+- Version: 1.0.3-
+- Tags: anime-girl
+
+
+## [JAK Gunpack](https://www.curseforge.com/minecraft/customization/tacz-jak-gunpack)
+- Creator: flaggg (Discord ID: ?)
+- Version: 1.1.4+
+- Tags: videogames, cod, call-of-duty, call of duty
+
+
+## [Call of Duty Modern Warfare 2019 Gunpack](https://www.curseforge.com/minecraft/customization/tacz-call-of-duty-modern-warfare-2019-gunpack)
+- Creator: TuziBeier (Discord ID: 400931490935865366)
+- Version: 1.1.4+
+- Tags: videogames, cod, call-of-duty, call of duty
+
+
+## [Doom Gunpack](https://www.curseforge.com/minecraft/customization/tacz-doom-pack)
+- Creator: Jonhnathan64 (Discord ID: 462430665993093120)
+- Version: 1.1.4+
+- Tags: videogames, doom
+
+
+## [Infinite Origin](https://www.curseforge.com/minecraft/customization/tacz-infinite-origin)
+- Creator: Takanashi_Kiana (Discord ID: ?)
+- Version: 1.1.4+
+- Tags: guns
+
+
+## [Call of Duty Ghost Gunpack](https://www.curseforge.com/minecraft/customization/tacz-call-of-duty-ghost-gunpack)
+- Creator: TuziBeier (Discord ID: 400931490935865366)
+- Version: 1.1.4+
+- Tags: videogames, cod, call-of-duty, call of duty
+
+
+## [Call of Duty Black Ops III Gunpack](https://www.curseforge.com/minecraft/customization/tacz-call-of-duty-black-ops-iii-gunpack)
+- Creator: TuziBeier (Discord ID: 400931490935865366)
+- Version: 1.1.4+
+- Tags: videogames, cod, call-of-duty, call of duty
+
+
+## [Eurrussia Variantz Gunpack](https://www.curseforge.com/minecraft/mc-addons/eurrussia-variantz-tacz)
+- Creator: Kenjisutro (Discord ID: his account got hacked and ever since he never came back)
+- Version: 1.1.5+
+- Tags: glocks, pistols
+
+
+## [Personal Defense Solution Gunpack](https://www.curseforge.com/minecraft/customization/tacz-personal-solution)
+- Creator: AS12 (Discord ID: ?)
+- Version: 1.1.4+
+- Tags: guns
+
+
+## [mwiii Gunpack](https://www.curseforge.com/minecraft/customization/taczmwiii-gunpack)
+- Creator: twospring (Discord ID: ?)
+- Version: 1.1.4+
+- Tags: guns, attachments
+
+
+## [Timeless Renew Gunpack](https://www.curseforge.com/minecraft/customization/tacz-timeless-renew)
+- Creator: TCinder (Discord ID: 958260792061485106)
+- Version: 1.1.4+
+- Tags: guns
+
+
+## [Call of Duty Black Ops 6 Gunpack](https://www.curseforge.com/minecraft/customization/tacz-call-of-duty-black-ops-6-gunpack)
+- Creator: TuziBeier (Discord ID: 400931490935865366)
+- Version: 1.1.4+
+- Tags: videogames, cod, call-of-duty, call of duty
