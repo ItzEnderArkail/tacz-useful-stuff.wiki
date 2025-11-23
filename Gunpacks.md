@@ -861,7 +861,7 @@ Some gunpacks might also get either one of these emojis depending their purpose:
 - Tags: melees
 
 
-### [Huzai Gun](https://www.curseforge.com/minecraft/customization/tacz-huzai-gun)
+### [Huzai Gun](https://www.curseforge.com/minecraft/customization/tacz-huzai-gun)
 - Creator: Huzai (Discord ID: ?)
 - Version: 1.1.5+
 - Tags: guns
