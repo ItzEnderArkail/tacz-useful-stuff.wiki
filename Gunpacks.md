@@ -4,9 +4,13 @@ Version means the version of tacz you need to run this gunpack
 
 Some gunpacks might also get either one of these emojis depending their purpose:
 👎: the gunpack is really bad in every aspect, models, animations and textures
+
 👍: the gunpack is good, better than the average
+
 ⭐: the gunpack is well made, but it doesn't fit the tacz aesthetic
+
 🌟: the gunpack is 10/10, it even fits the tacz aesthetic
+
 ❤️: it's my favorite :)
 
 ***
