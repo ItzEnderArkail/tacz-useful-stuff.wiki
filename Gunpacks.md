@@ -966,10 +966,16 @@ Some gunpacks might also get either one of these emojis depending their purpose:
 ### [CREX's P-06 Gunpack](https://www.curseforge.com/minecraft/customization/crexs-black-ops-iii-p06-gunpack-for-tacz)
 - Creator: CREX (Discord ID: 536696967120814090)
 - Version: 1.1.4+
-- Tags: GUNS
+- Tags: guns
 
 
 ### [Qiaosun's troll Gunpack](https://www.curseforge.com/minecraft/customization/tac-z-qiaosuns-troll-gunpack)
 - Creator: Tmhgutsun (Discord ID: ?)
 - Version: 1.1.4+
 - Tags: guns, memes, attachments
+
+
+### [Cataclysm Guns](https://www.curseforge.com/minecraft/customization/tacz-cataclysm-guns)
+- Creator: xXStrayXx (Discord ID: ?)
+- Version: 1.1.5+
+- Tags: guns
