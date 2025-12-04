@@ -514,7 +514,7 @@ Some gunpacks might also get either one of these emojis depending their purpose:
 
 
 ### [Khan's Craft Gunpack](https://www.curseforge.com/minecraft/customization/tacz-khancraftgunpack)
-- Creator: Khan_offline (Discord ID: ?)
+- Creator: Khan_offline (Discord ID: 1445659504766222411)
 - Version: 1.1.5+
 - Tags: ww1, ww2, pre-ww1, older weaponry, old guns
 
