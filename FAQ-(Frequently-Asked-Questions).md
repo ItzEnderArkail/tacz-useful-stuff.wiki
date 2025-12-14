@@ -9,6 +9,6 @@ Apart from the [discord's faq](https://discord.gg/uX6TdWUVpA) which can be found
 
 - [🇷🇺 Русский](https://github.com/ItzEnderArkail/tacz-useful-stuff/blob/main/faq_ru.md)
 
-- [🇨🇳 Chinese](https://github.com/ItzEnderArkail/tacz-useful-stuff/blob/main/faq_cn.md)
+- [🇨🇳 中文](https://github.com/ItzEnderArkail/tacz-useful-stuff/blob/main/faq_cn.md)
 
 - [🇻🇳 Việt Nam](https://github.com/ItzEnderArkail/tacz-useful-stuff/blob/main/faq_vn.md)
