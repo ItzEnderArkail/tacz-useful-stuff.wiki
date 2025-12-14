@@ -1,4 +1,4 @@
-Apart from the discord, you can also find the FAQ in this wiki
+Apart from the [discord](https://discord.gg/uX6TdWUVpA), you can also find the FAQ in this wiki
 
 # Choose your language
 - [🇺🇸 English](https://github.com/ItzEnderArkail/tacz-useful-stuff/blob/main/faq_en.md)
