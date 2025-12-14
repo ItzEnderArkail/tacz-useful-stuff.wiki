@@ -3,7 +3,7 @@ Apart from the [discord's faq](https://discord.gg/uX6TdWUVpA) which can be found
 
 
 # Choose your language
-- [🇺🇸 English](https://github.com/ItzEnderArkail/tacz-useful-stuff/blob/main/faq_en.md)
+- [🇺🇸 English](https://github.com/ItzEnderArkail/tacz-useful-stuff/blob/836da17b881870f27505545a0dafb92c1732df48/faq_en.md)
 
 - [🇪🇸 Español](https://github.com/ItzEnderArkail/tacz-useful-stuff/blob/main/faq_es.md)
 
