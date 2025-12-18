@@ -979,3 +979,8 @@ Some gunpacks might also get either one of these emojis depending their purpose:
 - Creator: xXStrayXx (Discord ID: ?)
 - Version: 1.1.5+
 - Tags: guns
+
+### [Apex weapons pack](https://www.curseforge.com/minecraft/mc-addons/tacz-apex-weapons-pack)
+- Creator: SunBrella (Discord ID: ?)
+- Version: 1.1.6+
+- Tags: guns, videogames
