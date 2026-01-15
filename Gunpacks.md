@@ -2,15 +2,15 @@ Information or gunpacks might be outdated or missing, if so please contact me th
 use your browser f3 search feature in order to find what you want
 Version means the version of tacz you need to run this gunpack
 
-Some gunpacks might also get either one of these emojis depending their purpose:
+Some gunpacks might also get a rating depending how good they are:
 
-👎: the gunpack is really bad in every aspect, models, animations and textures
+⭐1-2: the gunpack is really bad in every aspect, models, animations and textures
 
-👍: the gunpack is good, better than the average
+⭐3: the gunpack is average, better than nothing
 
-⭐: the gunpack is well made, but it doesn't fit the tacz aesthetic
+⭐4: the gunpack is well made, but it doesn't fit the tacz aesthetic
 
-🌟: the gunpack is 10/10, it even fits the tacz aesthetic
+🌟5: the gunpack is 10/10, it even fits the tacz aesthetic
 
 ❤️: it's my favorite :)
 
