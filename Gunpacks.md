@@ -10,7 +10,7 @@ Some gunpacks might also get a rating depending how good they are:
 
 ⭐4: the gunpack is well made, but it doesn't fit the tacz aesthetic
 
-🌟5: the gunpack is 10/10, it even fits the tacz aesthetic
+⭐5: the gunpack is a 10/10, it even fits the tacz aesthetic
 
 ❤️: it's my favorite :)
 
