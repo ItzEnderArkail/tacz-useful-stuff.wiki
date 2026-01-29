@@ -17,7 +17,7 @@ Check the [guide](https://github.com/ItzEnderArkail/tacz-useful-stuff/wiki/Gunpa
 
 You want more guns or attachments for TaCZ?
 
-You can look for [more here](https://github.com/ItzEnderArkail/tacz-useful-stuff/wiki/Gunpacks)
+You can look for [gunpacks](https://github.com/ItzEnderArkail/tacz-useful-stuff/wiki/Gunpacks) here
 
 
 Do you wanna chat with others or check for servers using the mod?
