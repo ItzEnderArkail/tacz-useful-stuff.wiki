@@ -2,7 +2,7 @@ You can find cool stuff for TaCZ here gunpacks, answers to your problems, guides
 
 Need mods that complement TaCZ like adding more functionaility to the base mod?
 
-[Complementary Mods](https://github.com/ItzEnderArkail/tacz-useful-stuff/wiki/Complementary-Mods)
+There are a ton of [complementary mods](https://github.com/ItzEnderArkail/tacz-useful-stuff/wiki/Complementary-Mods) for your modpack
 
 
 Are you having issues with the mod? or is there any problem with it?
