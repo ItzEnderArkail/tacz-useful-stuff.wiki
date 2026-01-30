@@ -984,3 +984,13 @@ Some gunpacks might also get a rating depending how good they are:
 - Creator: SunBrella (Discord ID: ?)
 - Version: 1.1.6+
 - Tags: guns, videogames
+
+### [Craft Cry 5](https://www.curseforge.com/minecraft/customization/tacz-craft-cry-5-gun-pack)
+- Creator: tonier (Discord ID: 1117891054327300156)
+- Version: 1.1.6+
+- Tags: guns, videogames, far cry 5
+
+### [Mastery](https://www.curseforge.com/minecraft/customization/tacz-mastery)
+- Creator: TCinder (Discord ID: 958260792061485106)
+- Version: 1.1.6+
+- Tags: guns, attachments
