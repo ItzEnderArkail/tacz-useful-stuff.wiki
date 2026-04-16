@@ -14,6 +14,8 @@ Some gunpacks might also get a rating depending how good they are:
 
 ❤️: it's my favorite :)
 
+[Page 1](https://github.com/ItzEnderArkail/tacz-useful-stuff/blob/main/gunpackslist/list1.md)
+
 ***
 
 ### [Modern Warfare Gunpack](https://www.curseforge.com/minecraft/mc-addons/mw-gun-pack-for-tacz)
