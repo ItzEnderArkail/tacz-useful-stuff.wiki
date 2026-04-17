@@ -77,12 +77,6 @@ Some gunpacks might also get a rating depending how good they are:
 - Tags: videogame, attachments, sights, muzzles, lasers
 
 
-### [HareTactics](https://www.curseforge.com/minecraft/customization/tacz-haretactics-pack)
-- Creator: mt140 (Discord ID: 852861976065605652)
-- Version: 1.1.5+
-- Tags: attachments, guns, scopes, sights, muzzles, silencers, suppressors, grips, lasers
-
-
 ### [Modern Warfare 2019 Weapons](https://www.curseforge.com/minecraft/customization/tacz-modern-warfare-2019-weapons-for-tac-zero)
 - Creator: black_paper (Discord ID: ?)
 - Version: 1.1.4+
